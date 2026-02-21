@@ -1,0 +1,69 @@
+.home {
+  padding: 40px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  
+}
+
+/* Welcome Text */
+.welcome-text {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  color: white;
+}
+ p{
+  color: #0f172a;
+
+ }
+
+/* Slider */
+.slider {
+  position: relative;
+  width: 90%;
+  height: 70vh; 
+  margin: auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease-in-out;
+}
+
+/* Dots */
+.dots {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .welcome-text {
+    font-size: 1.7rem;
+  }
+
+  .slider-image {
+     height: 60vh;
+  }
+}
